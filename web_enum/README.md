@@ -11,6 +11,6 @@ docker-compose up -d
 ```
 
 2. **Access the application:**
-- HTTP: http://localhost
-- HTTPS: https://localhost 
+- HTTP: http://localhost:8880
+- HTTPS: https://localhost:8443
 
